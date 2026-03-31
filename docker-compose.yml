@@ -1,0 +1,9 @@
+services:
+  slack-dm-logger:
+    build: .
+    container_name: slack-dm-logger
+    env_file:
+      - .env
+    volumes:
+      - ./output:/output
+    restart: "no"          # 1回実行して終了
